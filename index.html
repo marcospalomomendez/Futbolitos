@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fútbol Total</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Fútbol Total</h1>
+    <nav>
+      <ul class="tabs">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#detalles">Detalles</a></li>
+        <li><a href="#extras">Extras</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- INICIO -->
+  <section id="inicio" class="tab-content active">
+    <h2>Jugadores Destacados</h2>
+
+    <div class="search-filter">
+      <input type="text" placeholder="Buscar jugador..."/>
+      <select>
+        <option value="">Todos</option>
+        <option value="delantero">Delantero</option>
+        <option value="defensa">Defensa</option>
+        <option value="portero">Portero</option>
+      </select>
+    </div>
+
+    <div class="card-grid">
+      <div class="card">
+        <img src="" alt="Lionel Messi"/>
+        <h3>Lionel Messi</h3>
+        <p>Delantero - Inter Miami</p>
+        <p><strong>Edad:</strong> 36</p>
+        <button>Ver detalles</button>
+      </div>
+      <div class="card">
+        <img src="" alt="Kylian Mbappé"/>
+        <h3>Kylian Mbappé</h3>
+        <p>Delantero - PSG</p>
+        <p><strong>Edad:</strong> 24</p>
+        <button>Ver detalles</button>
+      </div>
+      <div class="card">
+        <img src="" alt="Thibaut Courtois"/>
+        <h3>Thibaut Courtois</h3>
+        <p>Portero - Real Madrid</p>
+        <p><strong>Edad:</strong> 31</p>
+        <button>Ver detalles</button>
+      </div>
+      <div class="card">
+        <img src="" alt="Virgil van Dijk"/>
+        <h3>Virgil van Dijk</h3>
+        <p>Defensa - Liverpool</p>
+        <p><strong>Edad:</strong> 32</p>
+        <button>Ver detalles</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- DETALLES -->
+  <section id="detalles" class="tab-content">
+    <h2>Formulario de contacto</h2>
+    <form>
+      <input type="text" placeholder="Nombre completo" required />
+      <input type="email" placeholder="Correo electrónico" required />
+      <select required>
+        <option value="">Selecciona un motivo</option>
+        <option value="suscripcion">Suscripción</option>
+        <option value="comentario">Comentario</option>
+        <option value="soporte">Soporte</option>
+      </select>
+      <textarea rows="4" placeholder="Escribe tu mensaje..." required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <!-- EXTRAS -->
+  <section id="extras" class="tab-content">
+    <h2>Galería de Imágenes</h2>
+    <div class="galeria">
+      <img src="https://via.placeholder.com/150?text=Gol+1" alt="Gol 1" />
+      <img src="https://via.placeholder.com/150?text=Gol+2" alt="Gol 2" />
+      <img src="https://via.placeholder.com/150?text=Gol+3" alt="Gol 3" />
+      <img src="https://via.placeholder.com/150?text=Celebración" alt="Celebración" />
+      <img src="https://via.placeholder.com/150?text=Afición" alt="Afición" />
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Fútbol Total. Todos los derechos reservados.</p>
+  </footer>
+     <script src="tabs.js"></script>
+</body>
+</html>
